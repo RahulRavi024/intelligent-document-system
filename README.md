@@ -4,6 +4,10 @@ A simple RAG-based application that allows users to upload PDF documents and ask
 
 The application retrieves relevant information from the PDF and uses an LLM to generate answers.
 
+
+<img width="1917" height="935" alt="image" src="https://github.com/user-attachments/assets/4e56c690-f440-4c91-80c5-501479a3959a" />
+
+
 ## Features
 
 - Upload PDF documents.
